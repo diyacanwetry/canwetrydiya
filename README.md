@@ -1,4 +1,4 @@
-# 💖 For Twishu — Will You Be My Valentine?
+# 💖 For diya — Will You Be My Valentine?
 
 A romantic, interactive Valentine's Day website built with pure HTML, CSS, and JavaScript.
 
